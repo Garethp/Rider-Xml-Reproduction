@@ -1,0 +1,6 @@
+<!-- To reproduce error, copy "parent" into your clipboard, highlight the text "something" in it's opening tag
+and paste from your clipboard -->
+
+<parent>
+    <something></something>
+</parent>
